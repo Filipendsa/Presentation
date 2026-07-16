@@ -1,4 +1,8 @@
 import React, { useState, useEffect } from 'react';
+import revolutQr from './src/assets/qrcodes/revolut.png';
+import wiseQr from './src/assets/qrcodes/wise.png';
+import airaloQr from './src/assets/qrcodes/airalo.png';
+import holaflyQr from './src/assets/qrcodes/holafly.png';
 import { 
   ChevronRight, 
   ChevronLeft, 
@@ -13,7 +17,6 @@ import {
   CheckCircle2,
   XCircle,
   TrendingUp,
-  QrCode,
   MapPin,
   AlertCircle,
   Info,
@@ -22,37 +25,16 @@ import {
   Star
 } from 'lucide-react';
 
-const QRCodeMock = ({ value, label, subtitle }) => {
+const QRCodeCard = ({ label, subtitle, appStoreUrl, qrCodeSrc }: { label: string; subtitle: string; appStoreUrl: string; qrCodeSrc: string }) => {
   return (
-    <div className="flex flex-col items-center bg-white p-3 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-      <div className="w-32 h-32 bg-gray-50 flex items-center justify-center relative rounded-xl border border-gray-100 overflow-hidden mb-2">
-        <svg viewBox="0 0 100 100" className="w-24 h-24 text-gray-800">
-          <rect x="5" y="5" width="22" height="22" rx="4" fill="none" stroke="currentColor" strokeWidth="4" />
-          <rect x="10" y="10" width="12" height="12" rx="2" fill="currentColor" />
-          
-          <rect x="73" y="5" width="22" height="22" rx="4" fill="none" stroke="currentColor" strokeWidth="4" />
-          <rect x="78" y="10" width="12" height="12" rx="2" fill="currentColor" />
-          
-          <rect x="5" y="73" width="22" height="22" rx="4" fill="none" stroke="currentColor" strokeWidth="4" />
-          <rect x="10" y="78" width="12" height="12" rx="2" fill="currentColor" />
-          
-          <rect x="78" y="78" width="12" height="12" rx="2" fill="currentColor" />
-          
-          <path d="M 35 10 h 5 v 5 h -5 z M 45 10 h 10 v 5 h -10 z M 60 10 h 5 v 5 h -5 z" fill="currentColor" />
-          <path d="M 35 20 h 15 v 5 h -15 z M 55 20 h 5 v 5 h -5 z M 65 20 h 5 v 5 h -5 z" fill="currentColor" />
-          <path d="M 10 35 h 5 v 15 h -5 z M 20 35 h 10 v 5 h -10 z M 35 35 h 5 v 5 h -5 z M 45 35 h 15 v 5 h -15 z M 65 35 h 10 v 5 h -10 z" fill="currentColor" />
-          <path d="M 10 55 h 15 v 5 h -15 z M 30 55 h 5 v 10 h -5 z M 40 55 h 10 v 5 h -10 z M 55 55 h 5 v 5 h -5 z M 65 55 h 15 v 5 h -15 z" fill="currentColor" />
-          <path d="M 35 45 h 10 v 5 h -10 z M 50 45 h 5 v 5 h -5 z M 60 45 h 15 v 5 h -15 z" fill="currentColor" />
-          <path d="M 10 65 h 5 v 5 h -5 z M 20 65 h 10 v 5 h -10 z M 35 65 h 5 v 5 h -5 z M 45 65 h 15 v 5 h -15 z M 75 65 h 15 v 5 h -15 z" fill="currentColor" />
-          <path d="M 35 75 h 5 v 15 h -5 z M 45 75 h 10 v 5 h -10 z M 60 75 h 5 v 5 h -5 z M 70 75 h 5 v 10 h -5 z" fill="currentColor" />
-          <path d="M 45 85 h 15 v 5 h -15 z M 65 85 h 5 v 5 h -5 z" fill="currentColor" />
-        </svg>
-        <div className="absolute left-0 top-0 w-full h-0.5 bg-indigo-500/50 animate-pulse"></div>
+    <div className="flex flex-col items-center bg-white p-4 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+      <div className="w-36 h-36 bg-white flex items-center justify-center rounded-xl border border-gray-100 mb-3 p-1.5 overflow-hidden">
+        <img src={qrCodeSrc} alt={`QR Code ${label}`} className="w-full h-full object-contain" />
       </div>
-      <span className="text-xs font-bold text-gray-800">{label}</span>
+      <span className="text-sm font-bold text-gray-800">{label}</span>
       <span className="text-[10px] text-gray-400 mb-2">{subtitle}</span>
-      <a href={value} target="_blank" rel="noopener noreferrer" className="px-3 py-1 bg-indigo-50 hover:bg-indigo-100 text-indigo-600 rounded-full text-[10px] font-semibold transition-colors truncate max-w-[120px] text-center">
-        Acessar Link
+      <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="px-3 py-1 bg-indigo-50 hover:bg-indigo-100 text-indigo-600 rounded-full text-[10px] font-semibold transition-colors">
+        App Store
       </a>
     </div>
   );
@@ -396,28 +378,32 @@ const slidesData = [
     content: (
       <div className="flex flex-col h-full justify-center space-y-4">
         <p className="text-sm text-gray-600 text-center font-medium">
-          Escaneie os códigos abaixo para baixar os apps fundamentais para a viagem.
+          Escaneie os códigos abaixo com a câmera do iPhone para baixar os apps direto na App Store.
         </p>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <QRCodeMock 
-            value="https://revolut.com/referral/?referral-code=filipe_03_6k2p!JUL2-26-AR-BR-L1&geo-redirect" 
-            label="Revolut (Filipe)" 
-            subtitle="Indicação Especial"
+          <QRCodeCard 
+            label="Revolut" 
+            subtitle="Cartão Principal"
+            appStoreUrl="https://apps.apple.com/app/revolut/id932493382"
+            qrCodeSrc={revolutQr}
           />
-          <QRCodeMock 
-            value="https://wise.com" 
+          <QRCodeCard 
             label="Wise" 
             subtitle="Cartão Backup"
+            appStoreUrl="https://apps.apple.com/app/wise/id612261027"
+            qrCodeSrc={wiseQr}
           />
-          <QRCodeMock 
-            value="https://www.airalo.com" 
+          <QRCodeCard 
             label="Airalo" 
             subtitle="eSIM de Internet"
+            appStoreUrl="https://apps.apple.com/app/airalo/id1475911720"
+            qrCodeSrc={airaloQr}
           />
-          <QRCodeMock 
-            value="https://esim.holafly.com" 
+          <QRCodeCard 
             label="Holafly" 
             subtitle="eSIM Ilimitado"
+            appStoreUrl="https://apps.apple.com/app/holafly/id1538906528"
+            qrCodeSrc={holaflyQr}
           />
         </div>
       </div>
