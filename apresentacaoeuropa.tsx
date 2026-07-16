@@ -3,16 +3,16 @@ import revolutQr from './src/assets/qrcodes/revolut.png';
 import wiseQr from './src/assets/qrcodes/wise.png';
 import airaloQr from './src/assets/qrcodes/airalo.png';
 import holaflyQr from './src/assets/qrcodes/holafly.png';
-import { 
-  ChevronRight, 
-  ChevronLeft, 
-  CreditCard, 
-  Smartphone, 
-  Wifi, 
-  Globe2, 
-  ShieldCheck, 
-  Euro, 
-  PlaneTakeoff, 
+import {
+  ChevronRight,
+  ChevronLeft,
+  CreditCard,
+  Smartphone,
+  Wifi,
+  Globe2,
+  ShieldCheck,
+  Euro,
+  PlaneTakeoff,
   Clock,
   CheckCircle2,
   XCircle,
@@ -125,7 +125,7 @@ const slidesData = [
             <p className="text-gray-600 text-sm">O IOF padrão para gastos internacionais é de 3,5%. No entanto, as contas globais oferecem rotas legais para reduzir drasticamente esse custo.</p>
           </div>
         </div>
-        
+
         <div className="grid md:grid-cols-2 gap-6">
           <div className="bg-gray-50 p-6 rounded-xl border border-gray-200">
             <h4 className="font-bold text-lg mb-4 text-gray-800 border-b pb-2 flex items-center justify-between">
@@ -240,7 +240,7 @@ const slidesData = [
             </div>
           </div>
         </div>
-        
+
         <div className="space-y-4">
           <div className="bg-white p-4 rounded-xl border border-gray-100 shadow-sm flex items-start space-x-3">
             <span className="flex items-center justify-center bg-indigo-100 text-indigo-700 w-8 h-8 rounded-full font-bold shrink-0">3</span>
@@ -293,36 +293,36 @@ const slidesData = [
         <div className="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl">
           <p className="text-xs text-blue-800 font-medium">Recomendação: Se o celular for compatível, o **eSIM** permite descer do avião com internet sem precisar abrir o aparelho ou procurar lojas no aeroporto.</p>
         </div>
-        
+
         <div className="grid md:grid-cols-2 gap-6">
           <div className="border-2 border-indigo-200 bg-white p-6 rounded-xl relative">
             <div className="absolute top-0 right-0 bg-indigo-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">Nossa Escolha</div>
-            <h4 className="font-bold text-lg mb-2 flex items-center"><Smartphone className="mr-2 text-indigo-500" size={20}/> eSIM (Viagem de 15 Dias)</h4>
+            <h4 className="font-bold text-lg mb-2 flex items-center"><Smartphone className="mr-2 text-indigo-500" size={20} /> eSIM (Viagem de 15 Dias)</h4>
             <div className="bg-gray-50 p-3 rounded text-xs space-y-2">
               <div>
                 <strong className="text-indigo-600">Airalo Eurolink (Dados):</strong>
-                <br/>• 10GB / 15 dias: **€25,00**
-                <br/>• 20GB / 15 dias: **€42,00**
-                <br/>• Funciona em 42 países (5G local)
+                <br />• 10GB / 15 dias: **€25,00**
+                <br />• 20GB / 15 dias: **€42,00**
+                <br />• Funciona em 42 países (5G local)
               </div>
               <div className="border-t pt-2">
                 <strong className="text-indigo-600">Holafly (Ilimitado):</strong>
-                <br/>• 15 dias: **~US$ 47** (1GB/dia de Roteador)
-                <br/>• Ideal para consumo pesado de vídeos e mapas
+                <br />• 15 dias: **~US$ 47** (1GB/dia de Roteador)
+                <br />• Ideal para consumo pesado de vídeos e mapas
               </div>
             </div>
           </div>
-          
+
           <div className="border border-gray-200 bg-white p-6 rounded-xl">
-            <h4 className="font-bold text-lg mb-2 flex items-center"><CreditCard className="mr-2 text-gray-600" size={20}/> Chip Físico Local (Comprar lá)</h4>
+            <h4 className="font-bold text-lg mb-2 flex items-center"><CreditCard className="mr-2 text-gray-600" size={20} /> Chip Físico Local (Comprar lá)</h4>
             <div className="bg-gray-50 p-3 rounded text-xs space-y-2">
               <div>
                 <strong className="text-gray-800">Portugal (Vodafone Travellers):</strong>
-                <br/>• Plano de turista por **~€20** (muito giga e ligações locais, 30 dias de validade).
+                <br />• Plano de turista por **~€20** (muito giga e ligações locais, 30 dias de validade).
               </div>
               <div className="border-t pt-2">
                 <strong className="text-gray-800">Espanha (Orange Prepaid):</strong>
-                <br/>• Planos excelentes por **€10 a €20** com até 60GB de dados para uso em 28 dias.
+                <br />• Planos excelentes por **€10 a €20** com até 60GB de dados para uso em 28 dias.
               </div>
               <div className="border-t pt-2 text-[10px] text-gray-500">
                 💡 Nota: Por lei, roaming na União Europeia é grátis. O chip que você comprar em Portugal funciona normalmente na Espanha e vice-versa.
@@ -353,7 +353,7 @@ const slidesData = [
             </div>
           </div>
         </div>
-        
+
         <div className="space-y-4">
           <h3 className="text-lg font-bold text-gray-800 border-b pb-2 flex items-center">
             <MapPin className="text-red-500 mr-2" size={20} /> Espanha 🇪🇸
@@ -381,28 +381,28 @@ const slidesData = [
           Escaneie os códigos abaixo com a câmera do iPhone para baixar os apps direto na App Store.
         </p>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <QRCodeCard 
-            label="Revolut" 
+          <QRCodeCard
+            label="Revolut"
             subtitle="Cartão Principal"
-            appStoreUrl="https://apps.apple.com/app/revolut/id932493382"
+            appStoreUrl="https://revolut.com/referral/?referral-code=filipe_03_6k2p!JUL2-26-AR-BR-L1&geo-redirect"
             qrCodeSrc={revolutQr}
           />
-          <QRCodeCard 
-            label="Wise" 
+          <QRCodeCard
+            label="Wise"
             subtitle="Cartão Backup"
-            appStoreUrl="https://apps.apple.com/app/wise/id612261027"
+            appStoreUrl="https://wise.com/invite/ahpc/filipenogueiras"
             qrCodeSrc={wiseQr}
           />
-          <QRCodeCard 
-            label="Airalo" 
+          <QRCodeCard
+            label="Airalo"
             subtitle="eSIM de Internet"
-            appStoreUrl="https://apps.apple.com/app/airalo/id1475911720"
+            appStoreUrl="https://apps.apple.com/us/app/airalo-esim-for-travel-data/id1475911720"
             qrCodeSrc={airaloQr}
           />
-          <QRCodeCard 
-            label="Holafly" 
+          <QRCodeCard
+            label="Holafly"
             subtitle="eSIM Ilimitado"
-            appStoreUrl="https://apps.apple.com/app/holafly/id1538906528"
+            appStoreUrl="https://apps.apple.com/us/app/holafly-esim-unlimited-data/id1629600786"
             qrCodeSrc={holaflyQr}
           />
         </div>
@@ -416,21 +416,21 @@ const slidesData = [
       <div className="flex flex-col h-full justify-center">
         <ul className="space-y-4">
           <li className="bg-white p-4 rounded-lg shadow-sm border-l-4 border-blue-500 flex items-center">
-            <div className="bg-blue-100 p-2 rounded-full mr-4"><Clock className="text-blue-600" size={24}/></div>
+            <div className="bg-blue-100 p-2 rounded-full mr-4"><Clock className="text-blue-600" size={24} /></div>
             <div>
               <h4 className="font-bold text-gray-800">Câmbio Planejado</h4>
               <p className="text-sm text-gray-600">Compre Euros nos dias de semana na Revolut Premium (IOF 0%) e trave a cotação. Evite flutuações e faça o planejamento com antecedência.</p>
             </div>
           </li>
           <li className="bg-white p-4 rounded-lg shadow-sm border-l-4 border-green-500 flex items-center">
-            <div className="bg-green-100 p-2 rounded-full mr-4"><ShieldCheck className="text-green-600" size={24}/></div>
+            <div className="bg-green-100 p-2 rounded-full mr-4"><ShieldCheck className="text-green-600" size={24} /></div>
             <div>
               <h4 className="font-bold text-gray-800">A Regra dos Dois Cartões</h4>
               <p className="text-sm text-gray-600">Revolut Premium como titular de todas as compras. Ative a Wise com Rende+ (IOF 1,1%) e deixe lá como o backup de segurança.</p>
             </div>
           </li>
           <li className="bg-white p-4 rounded-lg shadow-sm border-l-4 border-purple-500 flex items-center">
-            <div className="bg-purple-100 p-2 rounded-full mr-4"><PlaneTakeoff className="text-purple-600" size={24}/></div>
+            <div className="bg-purple-100 p-2 rounded-full mr-4"><PlaneTakeoff className="text-purple-600" size={24} /></div>
             <div>
               <h4 className="font-bold text-gray-800">Internet Pronta</h4>
               <p className="text-sm text-gray-600">Instale e ative o eSIM um dia antes do embarque (dia 02/Set). Assim que as rodas do avião tocarem o solo em Lisboa, a internet estará ativa.</p>
@@ -475,10 +475,10 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-gray-100 flex items-center justify-center p-4 font-sans text-gray-900">
-      
+
       {/* Container da Apresentação (Aspect Ratio 16:9 ideal) */}
       <div className="w-full max-w-5xl bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col relative" style={{ height: '85vh', minHeight: '650px' }}>
-        
+
         {/* Header Bar */}
         <div className="h-16 border-b flex items-center justify-between px-8 bg-white/80 backdrop-blur-sm z-10">
           <div className="flex items-center space-x-2 text-indigo-600 font-bold">
@@ -498,7 +498,7 @@ export default function App() {
               {slidesData[currentSlide].title}
             </h2>
           )}
-          
+
           {/* Conteúdo Dinâmico */}
           <div className="h-[calc(100%-4rem)] transition-opacity duration-500 ease-in-out">
             {slidesData[currentSlide].content}
@@ -507,14 +507,13 @@ export default function App() {
 
         {/* Footer Navigation */}
         <div className="h-20 border-t bg-white flex items-center justify-between px-8">
-          <button 
+          <button
             onClick={prevSlide}
             disabled={currentSlide === 0}
-            className={`flex items-center px-4 py-2 rounded-lg font-medium transition-colors ${
-              currentSlide === 0 
-                ? 'text-gray-300 cursor-not-allowed' 
-                : 'text-gray-700 hover:bg-gray-100'
-            }`}
+            className={`flex items-center px-4 py-2 rounded-lg font-medium transition-colors ${currentSlide === 0
+              ? 'text-gray-300 cursor-not-allowed'
+              : 'text-gray-700 hover:bg-gray-100'
+              }`}
           >
             <ChevronLeft size={20} className="mr-2" /> Anterior
           </button>
@@ -525,29 +524,27 @@ export default function App() {
               <button
                 key={idx}
                 onClick={() => setCurrentSlide(idx)}
-                className={`w-3 h-3 rounded-full transition-all ${
-                  currentSlide === idx ? 'bg-indigo-600 w-6' : 'bg-gray-300 hover:bg-gray-400'
-                }`}
+                className={`w-3 h-3 rounded-full transition-all ${currentSlide === idx ? 'bg-indigo-600 w-6' : 'bg-gray-300 hover:bg-gray-400'
+                  }`}
                 aria-label={`Ir para slide ${idx + 1}`}
               />
             ))}
           </div>
 
-          <button 
+          <button
             onClick={nextSlide}
             disabled={currentSlide === slidesData.length - 1}
-            className={`flex items-center px-4 py-2 rounded-lg font-medium transition-colors ${
-              currentSlide === slidesData.length - 1 
-                ? 'text-gray-300 cursor-not-allowed' 
-                : 'bg-indigo-600 text-white hover:bg-indigo-700 shadow-md'
-            }`}
+            className={`flex items-center px-4 py-2 rounded-lg font-medium transition-colors ${currentSlide === slidesData.length - 1
+              ? 'text-gray-300 cursor-not-allowed'
+              : 'bg-indigo-600 text-white hover:bg-indigo-700 shadow-md'
+              }`}
           >
             Próximo <ChevronRight size={20} className="ml-2" />
           </button>
         </div>
 
       </div>
-      
+
       {/* Dica para o usuário */}
       <div className="absolute bottom-4 text-gray-400 text-sm hidden md:block">
         Use as setas do teclado (← / →) para navegar
