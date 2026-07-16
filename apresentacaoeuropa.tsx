@@ -94,8 +94,13 @@ const slidesData = [
         <div className="bg-gradient-to-br from-gray-900 to-black p-8 rounded-2xl text-white shadow-2xl transform transition hover:scale-105">
           <div className="flex justify-between items-center mb-6">
             <div>
-              <h2 className="text-2xl font-bold">Revolut Premium</h2>
-              <p className="text-xs text-gray-400 mt-1">R$ 19,99/mês (ou R$ 199,90/ano)</p>
+              <h2 className="text-2xl font-bold flex items-center gap-1.5">
+                Revolut Premium <span className="text-[9px] bg-green-500 text-white px-1.5 py-0.5 rounded font-bold uppercase tracking-wider">Promo</span>
+              </h2>
+              <p className="text-xs text-gray-400 mt-1">
+                <span className="text-white font-bold text-sm">R$ 9,99/mês</span> por 3 meses
+                <span className="block text-[10px] text-gray-400 mt-0.5">Regular: R$ 19,99/mês (ou R$ 199,90/ano)</span>
+              </p>
             </div>
             <CreditCard className="text-blue-400" size={32} />
           </div>
@@ -201,7 +206,10 @@ const slidesData = [
               </tr>
               <tr className="bg-indigo-50/50 font-medium text-indigo-900 border-l-4 border-indigo-500">
                 <td className="px-6 py-3 font-bold flex items-center">Premium ⭐</td>
-                <td className="px-6 py-3 font-bold">R$ 19,99</td>
+                <td className="px-6 py-3 font-bold">
+                  <div>R$ 9,99 <span className="text-[9px] bg-green-100 text-green-800 px-1 rounded font-bold uppercase ml-1">Promo</span></div>
+                  <div className="text-[9px] text-indigo-600 font-normal mt-0.5">R$ 19,99 após 3 meses</div>
+                </td>
                 <td className="px-6 py-3 font-bold text-green-600">Ilimitado (0%)</td>
                 <td className="px-6 py-3 font-bold text-green-600">0% (Sem taxas)</td>
                 <td className="px-6 py-3 font-bold">R$ 3.000/mês</td>
